@@ -1,0 +1,22 @@
+# Compiled binaries
+main
+*.o
+*.out
+
+# IDE configuration
+.vscode/
+
+# Test directories
+malware-lab/
+
+# Test files
+empty.txt
+fake.pdf
+sample.pdf
+sample.txt
+short.txt
+test.txt
+test.zip
+
+# Temporary files
+*.log
